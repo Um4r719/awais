@@ -175,41 +175,42 @@
             color: #b8860b;
             font-size: 1.2rem;
         }
+        
+        /* Footer - Dark Green Color */
         footer {
             background: #1f2a1b;
-            color: #e6dccf;
+            color: #ffffff;
             margin-top: 4rem;
-            padding: 2.5rem 0 1rem;
+            padding: 3.5rem 0 1.5rem;
             border-radius: 32px 32px 0 0;
         }
-        .footer-content {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: space-between;
-            gap: 2rem;
-        }
-        .footer-logo h3 {
-            font-size: 1.5rem;
-        }
-        .footer-links ul {
-            list-style: none;
-            margin-top: 0.5rem;
-        }
-        .footer-links a, .footer-contact a {
-            color: #ddcdb2;
+        .footer-links-bottom a {
+            color: #e6dccf;
             text-decoration: none;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: color 0.2s ease;
+        }
+        .footer-links-bottom a:hover {
+            color: #d4af7a;
         }
         .social-icons a {
-            color: #f3e5c9;
-            margin-right: 1rem;
-            font-size: 1.4rem;
+            color: #d4af7a;
+            margin: 0 0.6rem;
+            font-size: 1.3rem;
+            transition: transform 0.2s ease;
+            display: inline-block;
+        }
+        .social-icons a:hover {
+            transform: scale(1.1);
         }
         .copyright {
             text-align: center;
-            margin-top: 2rem;
+            margin-top: 1.5rem;
             font-size: 0.8rem;
             border-top: 1px solid #3b4635;
             padding-top: 1.5rem;
+            color: #b8c0cc;
         }
         .reveal {
             opacity: 0;
@@ -306,44 +307,43 @@
     </div>
 </main>
 
-<!-- Footer section: EXACTLY as in image - untouched, same content -->
+<!-- Footer section -->
 <footer>
-    <div class="container footer-content">
-        <div class="footer-logo">
-            <h3>Dr. Farhat Hashmi</h3>
-            <p>Online Quran Academy</p>
+    <div class="container" style="text-align: center;">
+        <!-- Logo -->
+        <div class="footer-logo" style="margin-bottom: 0.6rem;">
+            <h3 style="font-size: 1.6rem; letter-spacing: 2.5px; color: #ffffff; display: flex; align-items: center; justify-content: center; gap: 8px; font-weight: 700;">
+                <span style="color: #d4af7a; font-size: 1.8rem;">☾</span> Dr. Farhat Hashmi
+            </h3>
+            <p style="color: #d4af7a; letter-spacing: 3.5px; font-size: 0.72rem; text-transform: uppercase; margin-top: 6px; font-weight: 500;">
+                Online Quran Academy
+            </p>
         </div>
-        <div class="footer-links">
-            <h4>Explore</h4>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="courses.html">Courses</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="free-trial.html">Free Trial</a></li>
-            </ul>
+
+        <!-- Tagline -->
+        <p style="color: #b8c0cc; max-width: 420px; margin: 1.4rem auto 2rem; font-size: 0.95rem; line-height: 1.6;">
+            Helping learners build a lifelong connection with the Holy Quran.
+        </p>
+
+        <!-- 4 Bottom Buttons (Horizontal) -->
+        <div class="footer-links-bottom" style="display: flex; justify-content: center; flex-wrap: wrap; gap: 1.8rem; margin-bottom: 2rem;">
+            <a href="courses.html">Courses</a>
+            <a href="teachers.html">Teachers</a>
+            <a href="contact.html">Contact</a>
+            <a href="admission.html">Admission</a>
         </div>
-        <div class="footer-links">
-            <h4>Resources</h4>
-            <ul>
-                <li><a href="success-stories.html">Success Stories</a></li>
-                <li><a href="careers.html">Careers</a></li>
-                <li><a href="blog.html">Blog</a></li>
-                <li><a href="privacy-policy.html">Privacy Policy</a></li>
-            </ul>
-        </div>
-        <div class="footer-contact">
-            <p><i class="fas fa-phone-alt"></i> +971527876121</p>
-            <p><i class="fab fa-whatsapp"></i> +971527876121</p>
-            <p><i class="fas fa-envelope"></i> drfarhathashmiofficial5555@gmail.com</p>
-            <div class="social-icons">
-                <a href="#"><i class="fab fa-facebook"></i></a>
-                <a href="#"><i class="fab fa-instagram"></i></a>
-                <a href="#"><i class="fab fa-youtube"></i></a>
-            </div>
+
+        <!-- Social Icons -->
+        <div class="social-icons" style="margin-bottom: 0.5rem;">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
         </div>
     </div>
+
+    <!-- Copyright -->
     <div class="container copyright">
-        <p>© 2026 · Dr Farhat Hashmi official</p>
+        <p>© 2026 · Dr Farhat Hashmi Official</p>
     </div>
 </footer>
 
@@ -389,5 +389,4 @@
     })();
 </script>
 </body>
-  </html>
-  
+                                  </html>
